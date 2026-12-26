@@ -32,8 +32,6 @@ python -m venv .venv
 
 ## 3. Configuration sécurisée des identifiants (sans exposer de secrets)
 
-Aucune clé, aucun certificat privé ni mot de passe n'est inclus dans cette archive. Avant la première exécution :
-
 1. **Edge (`edge/main/secrets.h`) :**
    ```powershell
    Copy-Item edge\main\secrets.example.h edge\main\secrets.h
@@ -44,7 +42,7 @@ Aucune clé, aucun certificat privé ni mot de passe n'est inclus dans cette arc
    ```powershell
    Copy-Item infrastructure\mosquitto\mosquitto.example.conf infrastructure\mosquitto\mosquitto.conf
    ```
-   Éditez `infrastructure/mosquitto/mosquitto.conf` localement pour remplacer `<YOUR_EMQX_USERNAME>` et `<YOUR_EMQX_PASSWORD>`. Le certificat racine `emqx-ca.crt` est déjà présent.
+   Éditez `infrastructure/mosquitto/mosquitto.conf` localement pour remplacer `<YOUR_EMQX_USERNAME>` et `<YOUR_EMQX_PASSWORD>`.
 
 ## 4. Démarrage de l'infrastructure MQTT (Docker Mosquitto Bridge)
 
