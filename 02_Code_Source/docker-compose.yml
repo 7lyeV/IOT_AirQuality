@@ -1,0 +1,46 @@
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: airquality-mqtt
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:1883:1883"
+    volumes:
+      - ./infrastructure/mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - ./infrastructure/mosquitto/emqx-ca.crt:/mosquitto/config/emqx-ca.crt:ro
+      - mosquitto_data:/mosquitto/data
+      - mosquitto_log:/mosquitto/log
+
+  cloud:
+    build: ./cloud
+    container_name: airquality-cloud
+    restart: unless-stopped
+    environment:
+      DB_PATH: /app/data/cloud.db
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - cloud_data:/app/data
+
+  fog:
+    build: ./fog
+    container_name: airquality-fog
+    restart: unless-stopped
+    depends_on:
+      mosquitto:
+        condition: service_started
+      cloud:
+        condition: service_healthy
+    environment:
+      DB_PATH: /app/data/airquality.db
+      MQTT_BROKER: mosquitto
+      MQTT_PORT: "1883"
+      CLOUD_BASE_URL: http://cloud:8000
+    volumes:
+      - fog_data:/app/data
+
+volumes:
+  mosquitto_data:
+  mosquitto_log:
+  fog_data:
+  cloud_data:

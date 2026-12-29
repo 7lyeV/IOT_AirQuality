@@ -1,0 +1,12 @@
+{
+    "total_measurements":  284,
+    "averages":  {
+                     "temperature":  20.907042253521126,
+                     "humidity":  49.95070422535211,
+                     "light":  992.4154929577464,
+                     "potentiometer":  1049.9964788732395
+                 },
+    "data_quality":  {
+                         "VALID":  284
+                     }
+}

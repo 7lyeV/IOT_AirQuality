@@ -1,0 +1,476 @@
+{
+    "count":  10,
+    "summary":  {
+                    "total_measurements":  10,
+                    "edge_correlated_count":  10,
+                    "fog_count":  10,
+                    "cloud_count":  10,
+                    "three_way_complete_count":  10,
+                    "three_way_agree_count":  10,
+                    "three_way_disagree_count":  0,
+                    "fog_cloud_complete_count":  10,
+                    "fog_cloud_agree_count":  10
+                },
+    "comparisons":  [
+                        {
+                            "cloud_measurement_id":  284,
+                            "source_measurement_id":  283,
+                            "sample_id":  "bc1fd56c-15",
+                            "classroom_id":  "classroom_01",
+                            "temperature":  21.4,
+                            "humidity":  31.5,
+                            "light":  736.0,
+                            "potentiometer":  544.0,
+                            "quality_status":  "VALID",
+                            "timestamp_ms":  76680,
+                            "received_at":  "2026-11-28T11:21:26.388713+00:00",
+                            "edge":  {
+                                         "classification":  "BON",
+                                         "alert":  false,
+                                         "inference_time_ms":  2.791,
+                                         "sample_id":  "bc1fd56c-15",
+                                         "model_name":  "MLP_INT8",
+                                         "matched_by":  "source_measurement_id"
+                                     },
+                            "fog":  {
+                                        "classification":  "BON",
+                                        "inference_time_ms":  3.0338,
+                                        "co2_simulated":  552.5,
+                                        "model_name":  "DecisionTreeClassifier"
+                                    },
+                            "cloud":  {
+                                          "classification":  "BON",
+                                          "inference_time_ms":  32.8279,
+                                          "co2_simulated":  552.5,
+                                          "model_name":  "RandomForestClassifier"
+                                      },
+                            "agreement":  {
+                                              "status":  "ALL_AGREE",
+                                              "available_layers":  [
+                                                                       "edge",
+                                                                       "fog",
+                                                                       "cloud"
+                                                                   ],
+                                              "all_three_present":  true,
+                                              "three_way_agree":  true,
+                                              "edge_fog_agree":  true,
+                                              "edge_cloud_agree":  true,
+                                              "fog_cloud_agree":  true
+                                          }
+                        },
+                        {
+                            "cloud_measurement_id":  283,
+                            "source_measurement_id":  282,
+                            "sample_id":  "bc1fd56c-14",
+                            "classroom_id":  "classroom_01",
+                            "temperature":  21.4,
+                            "humidity":  31.5,
+                            "light":  736.0,
+                            "potentiometer":  544.0,
+                            "quality_status":  "VALID",
+                            "timestamp_ms":  71680,
+                            "received_at":  "2026-11-28T11:21:21.379177+00:00",
+                            "edge":  {
+                                         "classification":  "BON",
+                                         "alert":  false,
+                                         "inference_time_ms":  2.791,
+                                         "sample_id":  "bc1fd56c-14",
+                                         "model_name":  "MLP_INT8",
+                                         "matched_by":  "source_measurement_id"
+                                     },
+                            "fog":  {
+                                        "classification":  "BON",
+                                        "inference_time_ms":  1.0898,
+                                        "co2_simulated":  552.5,
+                                        "model_name":  "DecisionTreeClassifier"
+                                    },
+                            "cloud":  {
+                                          "classification":  "BON",
+                                          "inference_time_ms":  31.2215,
+                                          "co2_simulated":  552.5,
+                                          "model_name":  "RandomForestClassifier"
+                                      },
+                            "agreement":  {
+                                              "status":  "ALL_AGREE",
+                                              "available_layers":  [
+                                                                       "edge",
+                                                                       "fog",
+                                                                       "cloud"
+                                                                   ],
+                                              "all_three_present":  true,
+                                              "three_way_agree":  true,
+                                              "edge_fog_agree":  true,
+                                              "edge_cloud_agree":  true,
+                                              "fog_cloud_agree":  true
+                                          }
+                        },
+                        {
+                            "cloud_measurement_id":  282,
+                            "source_measurement_id":  281,
+                            "sample_id":  "bc1fd56c-13",
+                            "classroom_id":  "classroom_01",
+                            "temperature":  14.0,
+                            "humidity":  35.0,
+                            "light":  736.0,
+                            "potentiometer":  544.0,
+                            "quality_status":  "VALID",
+                            "timestamp_ms":  66680,
+                            "received_at":  "2026-11-28T11:21:16.392561+00:00",
+                            "edge":  {
+                                         "classification":  "MOYEN",
+                                         "alert":  false,
+                                         "inference_time_ms":  2.817,
+                                         "sample_id":  "bc1fd56c-13",
+                                         "model_name":  "MLP_INT8",
+                                         "matched_by":  "source_measurement_id"
+                                     },
+                            "fog":  {
+                                        "classification":  "MOYEN",
+                                        "inference_time_ms":  1.1124,
+                                        "co2_simulated":  552.5,
+                                        "model_name":  "DecisionTreeClassifier"
+                                    },
+                            "cloud":  {
+                                          "classification":  "MOYEN",
+                                          "inference_time_ms":  32.2385,
+                                          "co2_simulated":  552.5,
+                                          "model_name":  "RandomForestClassifier"
+                                      },
+                            "agreement":  {
+                                              "status":  "ALL_AGREE",
+                                              "available_layers":  [
+                                                                       "edge",
+                                                                       "fog",
+                                                                       "cloud"
+                                                                   ],
+                                              "all_three_present":  true,
+                                              "three_way_agree":  true,
+                                              "edge_fog_agree":  true,
+                                              "edge_cloud_agree":  true,
+                                              "fog_cloud_agree":  true
+                                          }
+                        },
+                        {
+                            "cloud_measurement_id":  281,
+                            "source_measurement_id":  280,
+                            "sample_id":  "bc1fd56c-12",
+                            "classroom_id":  "classroom_01",
+                            "temperature":  25.6,
+                            "humidity":  35.0,
+                            "light":  951.0,
+                            "potentiometer":  544.0,
+                            "quality_status":  "VALID",
+                            "timestamp_ms":  61680,
+                            "received_at":  "2026-11-28T11:21:11.378132+00:00",
+                            "edge":  {
+                                         "classification":  "MOYEN",
+                                         "alert":  false,
+                                         "inference_time_ms":  2.814,
+                                         "sample_id":  "bc1fd56c-12",
+                                         "model_name":  "MLP_INT8",
+                                         "matched_by":  "source_measurement_id"
+                                     },
+                            "fog":  {
+                                        "classification":  "MOYEN",
+                                        "inference_time_ms":  1.1059,
+                                        "co2_simulated":  552.5,
+                                        "model_name":  "DecisionTreeClassifier"
+                                    },
+                            "cloud":  {
+                                          "classification":  "MOYEN",
+                                          "inference_time_ms":  34.0123,
+                                          "co2_simulated":  552.5,
+                                          "model_name":  "RandomForestClassifier"
+                                      },
+                            "agreement":  {
+                                              "status":  "ALL_AGREE",
+                                              "available_layers":  [
+                                                                       "edge",
+                                                                       "fog",
+                                                                       "cloud"
+                                                                   ],
+                                              "all_three_present":  true,
+                                              "three_way_agree":  true,
+                                              "edge_fog_agree":  true,
+                                              "edge_cloud_agree":  true,
+                                              "fog_cloud_agree":  true
+                                          }
+                        },
+                        {
+                            "cloud_measurement_id":  280,
+                            "source_measurement_id":  279,
+                            "sample_id":  "bc1fd56c-11",
+                            "classroom_id":  "classroom_01",
+                            "temperature":  25.6,
+                            "humidity":  35.0,
+                            "light":  951.0,
+                            "potentiometer":  697.0,
+                            "quality_status":  "VALID",
+                            "timestamp_ms":  56680,
+                            "received_at":  "2026-11-28T11:21:06.415962+00:00",
+                            "edge":  {
+                                         "classification":  "MOYEN",
+                                         "alert":  false,
+                                         "inference_time_ms":  2.815,
+                                         "sample_id":  "bc1fd56c-11",
+                                         "model_name":  "MLP_INT8",
+                                         "matched_by":  "source_measurement_id"
+                                     },
+                            "fog":  {
+                                        "classification":  "MOYEN",
+                                        "inference_time_ms":  1.7302,
+                                        "co2_simulated":  637.01,
+                                        "model_name":  "DecisionTreeClassifier"
+                                    },
+                            "cloud":  {
+                                          "classification":  "MOYEN",
+                                          "inference_time_ms":  31.9851,
+                                          "co2_simulated":  637.01,
+                                          "model_name":  "RandomForestClassifier"
+                                      },
+                            "agreement":  {
+                                              "status":  "ALL_AGREE",
+                                              "available_layers":  [
+                                                                       "edge",
+                                                                       "fog",
+                                                                       "cloud"
+                                                                   ],
+                                              "all_three_present":  true,
+                                              "three_way_agree":  true,
+                                              "edge_fog_agree":  true,
+                                              "edge_cloud_agree":  true,
+                                              "fog_cloud_agree":  true
+                                          }
+                        },
+                        {
+                            "cloud_measurement_id":  279,
+                            "source_measurement_id":  278,
+                            "sample_id":  "bc1fd56c-10",
+                            "classroom_id":  "classroom_01",
+                            "temperature":  25.6,
+                            "humidity":  35.0,
+                            "light":  951.0,
+                            "potentiometer":  697.0,
+                            "quality_status":  "VALID",
+                            "timestamp_ms":  51680,
+                            "received_at":  "2026-11-28T11:21:01.359429+00:00",
+                            "edge":  {
+                                         "classification":  "MOYEN",
+                                         "alert":  false,
+                                         "inference_time_ms":  2.815,
+                                         "sample_id":  "bc1fd56c-10",
+                                         "model_name":  "MLP_INT8",
+                                         "matched_by":  "source_measurement_id"
+                                     },
+                            "fog":  {
+                                        "classification":  "MOYEN",
+                                        "inference_time_ms":  1.3761,
+                                        "co2_simulated":  637.01,
+                                        "model_name":  "DecisionTreeClassifier"
+                                    },
+                            "cloud":  {
+                                          "classification":  "MOYEN",
+                                          "inference_time_ms":  41.9137,
+                                          "co2_simulated":  637.01,
+                                          "model_name":  "RandomForestClassifier"
+                                      },
+                            "agreement":  {
+                                              "status":  "ALL_AGREE",
+                                              "available_layers":  [
+                                                                       "edge",
+                                                                       "fog",
+                                                                       "cloud"
+                                                                   ],
+                                              "all_three_present":  true,
+                                              "three_way_agree":  true,
+                                              "edge_fog_agree":  true,
+                                              "edge_cloud_agree":  true,
+                                              "fog_cloud_agree":  true
+                                          }
+                        },
+                        {
+                            "cloud_measurement_id":  278,
+                            "source_measurement_id":  277,
+                            "sample_id":  "bc1fd56c-9",
+                            "classroom_id":  "classroom_01",
+                            "temperature":  25.6,
+                            "humidity":  35.0,
+                            "light":  951.0,
+                            "potentiometer":  697.0,
+                            "quality_status":  "VALID",
+                            "timestamp_ms":  46680,
+                            "received_at":  "2026-11-28T11:20:56.363551+00:00",
+                            "edge":  {
+                                         "classification":  "MOYEN",
+                                         "alert":  false,
+                                         "inference_time_ms":  2.815,
+                                         "sample_id":  "bc1fd56c-9",
+                                         "model_name":  "MLP_INT8",
+                                         "matched_by":  "source_measurement_id"
+                                     },
+                            "fog":  {
+                                        "classification":  "MOYEN",
+                                        "inference_time_ms":  1.1161,
+                                        "co2_simulated":  637.01,
+                                        "model_name":  "DecisionTreeClassifier"
+                                    },
+                            "cloud":  {
+                                          "classification":  "MOYEN",
+                                          "inference_time_ms":  33.4742,
+                                          "co2_simulated":  637.01,
+                                          "model_name":  "RandomForestClassifier"
+                                      },
+                            "agreement":  {
+                                              "status":  "ALL_AGREE",
+                                              "available_layers":  [
+                                                                       "edge",
+                                                                       "fog",
+                                                                       "cloud"
+                                                                   ],
+                                              "all_three_present":  true,
+                                              "three_way_agree":  true,
+                                              "edge_fog_agree":  true,
+                                              "edge_cloud_agree":  true,
+                                              "fog_cloud_agree":  true
+                                          }
+                        },
+                        {
+                            "cloud_measurement_id":  277,
+                            "source_measurement_id":  276,
+                            "sample_id":  "bc1fd56c-8",
+                            "classroom_id":  "classroom_01",
+                            "temperature":  22.5,
+                            "humidity":  44.0,
+                            "light":  951.0,
+                            "potentiometer":  697.0,
+                            "quality_status":  "VALID",
+                            "timestamp_ms":  41680,
+                            "received_at":  "2026-11-28T11:20:51.361425+00:00",
+                            "edge":  {
+                                         "classification":  "MOYEN",
+                                         "alert":  false,
+                                         "inference_time_ms":  2.795,
+                                         "sample_id":  "bc1fd56c-8",
+                                         "model_name":  "MLP_INT8",
+                                         "matched_by":  "source_measurement_id"
+                                     },
+                            "fog":  {
+                                        "classification":  "MOYEN",
+                                        "inference_time_ms":  1.1491,
+                                        "co2_simulated":  637.01,
+                                        "model_name":  "DecisionTreeClassifier"
+                                    },
+                            "cloud":  {
+                                          "classification":  "MOYEN",
+                                          "inference_time_ms":  32.5705,
+                                          "co2_simulated":  637.01,
+                                          "model_name":  "RandomForestClassifier"
+                                      },
+                            "agreement":  {
+                                              "status":  "ALL_AGREE",
+                                              "available_layers":  [
+                                                                       "edge",
+                                                                       "fog",
+                                                                       "cloud"
+                                                                   ],
+                                              "all_three_present":  true,
+                                              "three_way_agree":  true,
+                                              "edge_fog_agree":  true,
+                                              "edge_cloud_agree":  true,
+                                              "fog_cloud_agree":  true
+                                          }
+                        },
+                        {
+                            "cloud_measurement_id":  276,
+                            "source_measurement_id":  275,
+                            "sample_id":  "bc1fd56c-7",
+                            "classroom_id":  "classroom_01",
+                            "temperature":  22.5,
+                            "humidity":  44.0,
+                            "light":  951.0,
+                            "potentiometer":  228.0,
+                            "quality_status":  "VALID",
+                            "timestamp_ms":  36680,
+                            "received_at":  "2026-11-28T11:20:46.365691+00:00",
+                            "edge":  {
+                                         "classification":  "MOYEN",
+                                         "alert":  false,
+                                         "inference_time_ms":  2.794,
+                                         "sample_id":  "bc1fd56c-7",
+                                         "model_name":  "MLP_INT8",
+                                         "matched_by":  "source_measurement_id"
+                                     },
+                            "fog":  {
+                                        "classification":  "MOYEN",
+                                        "inference_time_ms":  1.0809,
+                                        "co2_simulated":  377.94,
+                                        "model_name":  "DecisionTreeClassifier"
+                                    },
+                            "cloud":  {
+                                          "classification":  "MOYEN",
+                                          "inference_time_ms":  35.3038,
+                                          "co2_simulated":  377.94,
+                                          "model_name":  "RandomForestClassifier"
+                                      },
+                            "agreement":  {
+                                              "status":  "ALL_AGREE",
+                                              "available_layers":  [
+                                                                       "edge",
+                                                                       "fog",
+                                                                       "cloud"
+                                                                   ],
+                                              "all_three_present":  true,
+                                              "three_way_agree":  true,
+                                              "edge_fog_agree":  true,
+                                              "edge_cloud_agree":  true,
+                                              "fog_cloud_agree":  true
+                                          }
+                        },
+                        {
+                            "cloud_measurement_id":  275,
+                            "source_measurement_id":  274,
+                            "sample_id":  "bc1fd56c-6",
+                            "classroom_id":  "classroom_01",
+                            "temperature":  22.5,
+                            "humidity":  44.0,
+                            "light":  951.0,
+                            "potentiometer":  228.0,
+                            "quality_status":  "VALID",
+                            "timestamp_ms":  31680,
+                            "received_at":  "2026-11-28T11:20:41.360709+00:00",
+                            "edge":  {
+                                         "classification":  "MOYEN",
+                                         "alert":  false,
+                                         "inference_time_ms":  2.794,
+                                         "sample_id":  "bc1fd56c-6",
+                                         "model_name":  "MLP_INT8",
+                                         "matched_by":  "source_measurement_id"
+                                     },
+                            "fog":  {
+                                        "classification":  "MOYEN",
+                                        "inference_time_ms":  1.1077,
+                                        "co2_simulated":  377.94,
+                                        "model_name":  "DecisionTreeClassifier"
+                                    },
+                            "cloud":  {
+                                          "classification":  "MOYEN",
+                                          "inference_time_ms":  40.1696,
+                                          "co2_simulated":  377.94,
+                                          "model_name":  "RandomForestClassifier"
+                                      },
+                            "agreement":  {
+                                              "status":  "ALL_AGREE",
+                                              "available_layers":  [
+                                                                       "edge",
+                                                                       "fog",
+                                                                       "cloud"
+                                                                   ],
+                                              "all_three_present":  true,
+                                              "three_way_agree":  true,
+                                              "edge_fog_agree":  true,
+                                              "edge_cloud_agree":  true,
+                                              "fog_cloud_agree":  true
+                                          }
+                        }
+                    ]
+}
