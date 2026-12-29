@@ -1,0 +1,6 @@
+Compile command: gcc -O2 -II:\iot\AirQuality\edge\main I:\iot\AirQuality\reports\ai_performance_evaluation\scripts\edge_c_eval.c I:\iot\AirQuality\edge\main\airquality_inference.c I:\iot\AirQuality\edge\main\airquality_model.c -lm -o I:\iot\AirQuality\reports\ai_performance_evaluation\scripts\edge_c_eval.exe
+Compile stdout: 
+Compile stderr: 
+Run stdout: C_EVAL_OK samples=300 passes=10 sink=3167
+
+Run stderr: 

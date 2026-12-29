@@ -1,0 +1,24 @@
+=== READ-ONLY VERIFIED DATABASE EVIDENCE SNAPSHOT (2026-12-27) ===
+
+[FOG DB: fog/airquality.db]
+  raw_messages: 647 rows
+  measurements: 287 rows
+  processed_measurements: 287 rows
+  classifications: 287 rows
+  alerts: 73 rows
+  fog_predictions: 117 rows
+  cloud_sync: 287 rows
+  cloud_event_sync: 360 rows
+  cloud_prediction_sync: 117 rows
+  raw_messages by (topic, qos): [('airquality/classroom_01/alert', 1, 73), ('airquality/classroom_01/class', 1, 287), ('airquality/classroom_01/measurements', 0, 287)]
+  cloud_sync status: [('SENT', 287)]
+  cloud_event_sync status: [('SENT', 360)]
+  cloud_prediction_sync status: [('SENT', 117)]
+
+[CLOUD DB: cloud/cloud.db]
+  measurements: 288 rows
+  classifications: 287 rows
+  alerts: 73 rows
+  fog_predictions: 117 rows
+  cloud_predictions: 104 rows
+  3-way correlated rows: 36, unanimous agree: 33 (91.67%)
