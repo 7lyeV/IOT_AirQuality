@@ -1,0 +1,7 @@
+# Liens Publics de Simulation — AirQuality (Équipe 2)
+
+dataset:https://www.kaggle.com/datasets/uniquetech/classroom-air-quality
+Dépôt GitHub public : https://github.com/7lyeV/IOT_AirQuality.git
+Vidéo de démonstration : https://drive.google.com/file/d/1PBnw2dKbhbvdFWcx8SHesjyn0QD_WHLR/view?usp=sharing
+lien wokwi: https://wokwi.com/projects/484720809870356481
+Environnement de simulation : Wokwi Simulator via l’extension officielle pour Visual Studio Code, associé à PlatformIO et au framework ESP-IDF.
